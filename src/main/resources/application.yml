@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: message
+
+  cloud:
+    function:
+      definition: email|sms
+
+Server:
+  port: 9097
